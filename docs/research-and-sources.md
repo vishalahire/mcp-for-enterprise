@@ -90,6 +90,14 @@ MCP tool annotations are advisory. An enterprise should verify actual side effec
 - [Palantir action permissions](https://www.palantir.com/docs/foundry/action-types/permissions)
 - [Palantir Approvals](https://www.palantir.com/docs/foundry/approvals/overview)
 
+## Authentication and human oversight
+
+Focused review — 7 December 2026.
+
+The [authentication guide](authentication.md) maps identity, issuer, resource and execution permissions across gateway and direct routes, VS Code, Claude Code, Glean and Tableau. It includes source links for client registration, vendor identity, workload auth and delegated exchange. Its deployment choices and release checks are project recommendations.
+
+The [governed-actions guide](governed-actions.md) distinguishes host confirmation and MCP elicitation from independent approval. Glean's documented native input step has channel restrictions. A durable workflow with an independently enforced execution gate is the proposed cross-client design.
+
 ## Version qualification
 
 The MCP project published the 2026-07-28 revision with a stateless protocol core. Existing deployments may use earlier profiles. Select a version supported by all required components and record the tested combination.
