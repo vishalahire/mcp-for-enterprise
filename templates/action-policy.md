@@ -19,7 +19,10 @@ Status — proposed template. This record describes a business control to implem
 | Authoritative preview fields | |
 | Approval lifetime and revocation rules | |
 | Argument and record-version binding | |
-| Execution identity and downstream authorization | |
+| Proposal, approval and status channel with authenticated access | |
+| Durable resume, timeout, escalation and cancellation | |
+| Requester, client, approver, executor and downstream permissions | |
+| Reauthorization when requester access or delegated credentials change | |
 | Atomic checks and concurrency control | |
 | Idempotency and uncertain-outcome reconciliation | |
 | Partial-failure and compensation behavior | |
@@ -29,7 +32,7 @@ Status — proposed template. This record describes a business control to implem
 
 ## Verification scenarios
 
-Record expected and observed outcomes for allowed execution, denial, incorrect approver, changed arguments, wrong environment, changed record state, expired or revoked approval, duplicate execution, partial failure, uncertain outcome and direct-route bypass.
+Record expected and observed outcomes for allowed execution, denial, incorrect approver, changed arguments, wrong environment, changed record state, expired or revoked approval, duplicate execution, partial failure, uncertain outcome, direct-route bypass, requester offboarding, noninteractive clients and duplicate approval callbacks.
 
 ## Operating measures
 
