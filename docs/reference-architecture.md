@@ -12,6 +12,7 @@ flowchart TD
     A --> C["MCP client"]
     N --> M["API management"]
     C --> G["MCP gateway"]
+    C --> T
     G --> T["MCP server or bridge"]
     T --> M
     T --> V["Supported vendor integration"]
@@ -21,7 +22,7 @@ flowchart TD
 
 These are logical alternatives. A gateway product may combine functions, and a vendor MCP service may own its downstream API route. Preserve mandatory enforcement without unnecessary duplicate hops.
 
-API tools remain subject to approved API and agent-runtime controls. All MCP routes use the required MCP enforcement path. An approved API tool is not a bypass; an unapproved alternative route is.
+API tools remain subject to approved API and agent-runtime controls. MCP routes can pass through a gateway or reach a server directly when the direct route implements the required controls. An approved API tool is not a bypass; an unapproved alternative route is.
 
 For a provider that is another agent, use the separate [agent interaction decision tree](agent-interaction-decision-tree.md). API, MCP, framework-native invocation and A2A are candidates according to the required interaction contract. The receiving agent independently chooses its source-access interfaces.
 
@@ -59,6 +60,8 @@ The registry holds approved endpoints and ownership metadata. Runtime enforcemen
 OAuth discovery, redirect behavior and resource audiences must work through the actual gateway consumer URL. Obtain downstream credentials through an approved flow with the proper audience and scope. Verify token handling against the authorization specification applicable to the deployment.
 
 Restrict direct ingress and alternative credentials that would bypass required controls. For managed agent platforms, validate private connectivity, connector restrictions and vendor-direct routes with the platform owner.
+
+See [MCP authentication](authentication.md) for direct and gateway trust boundaries, resource audiences, client registration and downstream credentials.
 
 ## Tool contract
 
