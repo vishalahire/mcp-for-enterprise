@@ -15,6 +15,7 @@ This project helps architects and engineering teams choose an integration approa
 | How should my agent interact with another agent through API, MCP or A2A? | [Agent interaction decision tree](docs/agent-interaction-decision-tree.md) |
 | How do gateways, adapters and existing APIs fit together? | [Reference architecture](docs/reference-architecture.md) |
 | How should tools be reviewed, registered and operated? | [Governance and lifecycle](docs/governance.md) |
+| How do clients, gateways and SaaS servers authenticate and preserve identity? | [MCP authentication](docs/authentication.md) |
 | How do I govern create, update and delete actions? | [Governed actions](docs/governed-actions.md) |
 | What do the specifications and vendors actually document? | [Industry research and sources](docs/research-and-sources.md) |
 | What should a review record capture? | [Server review template](templates/server-review.md) and [action policy template](templates/action-policy.md) |
@@ -38,7 +39,7 @@ Recommendations describe a proposed enterprise operating model. Normative protoc
 
 The reference landscape includes existing HTTP APIs, hosted SaaS integrations, container-hosted adapters, API management, an MCP gateway and registry, and heterogeneous agent runtimes. Organizations can map these roles to their own products.
 
-The research baseline is 10 November 2026, with the system access and agent interaction decision models reviewed on 11 November 2026. Sources and compatibility considerations are maintained in the [research guide](docs/research-and-sources.md).
+The research baseline is 10 November 2026, with the system access and agent interaction decision models reviewed on 11 November 2026. Authentication and governed actions were reviewed on 7 December 2026. Sources and compatibility considerations are maintained in the [research guide](docs/research-and-sources.md).
 
 ## License
 
